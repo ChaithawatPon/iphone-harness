@@ -1,0 +1,21 @@
+[project]
+name = "iphone-harness"
+version = "0.2.0"
+description = "Control a real iPhone through macOS iPhone Mirroring: OCR eyes, CGEvent hands"
+requires-python = ">=3.10"
+dependencies = [
+    "pyobjc-framework-Quartz",
+    "pyobjc-framework-Vision",
+    "pyobjc-framework-Cocoa",
+    "pyobjc-framework-ApplicationServices",
+]
+
+[project.scripts]
+iphone-harness = "iphone_harness.run:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/iphone_harness"]

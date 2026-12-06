@@ -1,0 +1,7 @@
+{
+  "name": "iphone-harness",
+  "version": "0.2.0",
+  "description": "Control a real iPhone through macOS iPhone Mirroring: OCR eyes, CGEvent hands.",
+  "license": "MIT",
+  "skills": "./skills"
+}
